@@ -5,6 +5,6 @@
   "status": "Student",
   "stack": ["JavaScript", "TypeScript", "Node.js", "Express.js", "Next.js", "React"],
   "database": ["MongoDB", "Supabase"],
-  "interests": ["AOSP", "Custom Recovery"]
+  "interests": ["Web Development", "AOSP", "Custom Recovery"]
 }
 ```
